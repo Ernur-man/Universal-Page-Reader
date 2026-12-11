@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Universal AI Reader",
+  "version": "2.6.0",
+  "description": "Local reader: collect readable pages and export Markdown, JSON, TXT and RAG JSONL. No AI API or server.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "webNavigation"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Universal AI Reader \u2014 \u043e\u0442\u043a\u0440\u044b\u0442\u044c \u043f\u0430\u043d\u0435\u043b\u044c"
+  },
+  "minimum_chrome_version": "119"
+}
